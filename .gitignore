@@ -11,10 +11,7 @@ dist/
 venv/
 *~
 
-# Agent and editor working files stay out of the repository.
-.agents/
-.codex/
-AI.md
+# Local notes stay out of the repository.
 TODO.md
 
 # Disk images belong to their owners, never to this repository. Tests build
