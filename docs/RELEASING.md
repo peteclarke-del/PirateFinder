@@ -81,7 +81,7 @@ PIRATEFINDER_CATALOGUE=build/catalogue.sqlite ./piratefinder
    `packaging/greaseweazle-source.sha256`, and the Python dependencies in
    `packaging/runtime-requirements.txt`. Record any change in
    `THIRD_PARTY_NOTICES.md`.
-4. Update `README.md`, `ROADMAP.md`, `docs/CURRENT_STATUS.md` and the in-app
+4. Update `README.md`, `ROADMAP.md`, `docs/FEATURES.md` and the in-app
    help (`src/piratefinder/ui/help_content.py`) for user-visible changes. The
    download commands in `README.md` and `docs/INSTALLATION.md` fetch the
    latest release and name no version, so they need no change.

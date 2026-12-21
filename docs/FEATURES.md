@@ -1,4 +1,4 @@
-# Current implementation status
+# Features
 
 Version 0.2.5 adds Ubuntu 26.04 package support and makes application updates
 follow supported Ubuntu and Debian release upgrades. Version 0.2.4, released

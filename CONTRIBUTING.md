@@ -25,7 +25,7 @@ that host disk images. Report security defects according to
 5. Update the README, the documents under `docs/` and the in-app help when
    behaviour or terminology changes. The documentation describes what the code
    does now; planned work belongs in [ROADMAP.md](ROADMAP.md) and
-   [docs/CURRENT_STATUS.md](docs/CURRENT_STATUS.md).
+   [docs/FEATURES.md](docs/FEATURES.md).
 6. Submit a pull request using the repository template.
 
 ## Documentation and screenshots

@@ -23,7 +23,7 @@
 | Document | For |
 | --- | --- |
 | [Design](DESIGN.md) | How the parts fit together, the runtime interfaces, and the Find screen, details pane and virus handling. |
-| [Current status](CURRENT_STATUS.md) | What works now and what is not done yet. |
+| [Current status](FEATURES.md) | What works now and what is not done yet. |
 | [Roadmap](../ROADMAP.md) | The planned work, stage by stage. |
 | [Release process](RELEASING.md) | Publishing catalogue and application releases. |
 | [Contributing](../CONTRIBUTING.md) | The development workflow, the checks to run, the documentation and screenshot tools, and the rules for new catalogue sources. |

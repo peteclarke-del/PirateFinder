@@ -142,7 +142,7 @@ class LinkTests(unittest.TestCase):
             "docs/INSTALLATION.md",
             "docs/DATA_SOURCES.md",
             "docs/FORMAT_SUPPORT.md",
-            "docs/CURRENT_STATUS.md",
+            "docs/FEATURES.md",
             "docs/RELEASING.md",
             "ROADMAP.md",
             "CONTRIBUTING.md",

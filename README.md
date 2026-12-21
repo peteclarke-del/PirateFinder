@@ -520,7 +520,7 @@ new catalogue sources.
 - [Catalogue](docs/CATALOGUE.md): building and merging the catalogue, and how
   search works
 - [Design](docs/DESIGN.md): how the parts fit together
-- [Current status](docs/CURRENT_STATUS.md): what works and what does not yet
+- [Current status](docs/FEATURES.md): what works and what does not yet
 - [Release process](docs/RELEASING.md)
 - [Documentation index](docs/README.md)
 - [Roadmap](ROADMAP.md), [Contributing](CONTRIBUTING.md),
@@ -541,7 +541,7 @@ discs. One real
 floppy has been written so far: an 81-cylinder Atari ST disk, written and
 verified on a Greaseweazle F1 and read back identical to its TOSEC dump. The
 other formats have been checked against the real `gw` tool without a
-Greaseweazle attached. [Current status](docs/CURRENT_STATUS.md)
+Greaseweazle attached. [Current status](docs/FEATURES.md)
 lists what works and what is unfinished, and the [Roadmap](ROADMAP.md) the
 planned catalogue, library, writing and distribution work.
 

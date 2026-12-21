@@ -4,7 +4,7 @@ PirateFinder is developed in stages. Each stage below ends with the condition
 for calling it complete. No stage is complete while it reports a failure as
 anything but a plain sentence, keeps an unchecked download, or can write to a
 floppy the user has not inserted and confirmed.
-[Current status](docs/CURRENT_STATUS.md) lists what works now and what does
+[Current status](docs/FEATURES.md) lists what works now and what does
 not yet.
 
 ## 1. Catalogue
