@@ -439,15 +439,15 @@ thread after every change of text, filter, sort, mode or page, and drops an
 answer that arrives after a newer question. The table never sorts rows
 itself.
 
-- **Search entry**: searches 250 ms after typing stops. Every word must
+- Search entry: searches 250 ms after typing stops. Every word must
   match some field of a row (title, disc, series, crew, people, platform,
   type, year, file names or notes), and a series with a number such as
   "a250" names a disc. Enter opens the first result, Escape clears the
   entry and Ctrl+F focuses it.
-- **Titles and Discs**: two linked toggle buttons beside the entry. Titles
+- Titles and Discs: two linked toggle buttons beside the entry. Titles
   lists one row for each game, demo or program on a disc, and one for a
   disc that lists no titles; Discs lists one row for each disc.
-- **Sort**: a drop-down with Relevance, Title A to Z, Title Z to A, Year
+- Sort: a drop-down with Relevance, Title A to Z, Title Z to A, Year
   Oldest First, Year Newest First, Disc Number, Crew and Platform. The
   Title, Disc, Crew, Year and Platform column headers sort as well: a
   second click on Title or Year reverses the order, and on the others goes
@@ -461,7 +461,7 @@ itself.
   offer the values the catalogue has, each with its number of discs
   (`Finder.facets`). Clear Filters appears in the bar while any filter is
   on, and on the No Results page.
-- **Results table**: a `Gtk.ColumnView` with a tick box on each row. In
+- Results table: a `Gtk.ColumnView` with a tick box on each row. In
   Titles mode the columns are Title, Disc, Crew, Type (the title's kind),
   Year and Platform. In Discs mode they are Disc, Contents (up to six
   titles with the matching ones in bold, or the publisher and cracker of a
@@ -470,11 +470,11 @@ itself.
   column appears when a row on the page names a virus. The part of a word
   that a query word matches is in bold. Below 900 sp the Type column is
   hidden; below 600 sp Platform, Crew and Availability are hidden too.
-- **Pager**: "101 to 200 of 1,234 titles", buttons for the first,
+- Pager: "101 to 200 of 1,234 titles", buttons for the first,
   previous, next and last pages, a page number entry, and Rows per Page
   (50, 100, 200 or 500; 100 to start with). Ctrl+Page Down and Ctrl+Page Up
   change page.
-- **Ticks across pages**: a ticked row (by its tick box, or Space on the
+- Ticks across pages: a ticked row (by its tick box, or Space on the
   selected row) stays ticked when the page, sort, filters or text change.
   The action bar at the bottom counts the ticks ("3 titles selected on 2
   discs across 2 pages") and offers Clear, Add to Queue and Write Now.
@@ -482,7 +482,7 @@ itself.
   disc. Write Now writes the discs straight away without adding them to the
   queue. Ctrl+Return and Ctrl+plus do the same, and act on the disc in the
   details pane when nothing is ticked.
-- **Unmatched files bar**: after a search with text, an `Adw.Banner` above
+- Unmatched files bar: after a search with text, an `Adw.Banner` above
   the results counts the library files that match no catalogue disc but
   match the search by file name, volume label or the names of the files on
   the disk. Show Files lists them in a dialog. Each can be added to the
@@ -522,14 +522,14 @@ loading the disc again. From the top:
   8 to 12 KB for the other sites.
   A fresh cached picture costs no request, so a stopped download carries on
   where it stopped.
-- **Heading and buttons**: the title and its disc, or the disc label with
+- Heading and buttons: the title and its disc, or the disc label with
   its series, date, platform and kind; a warning when the catalogue lists
   the disc as damaged, intro only or missing; Write Now, Add to Queue, and a
   menu with Download Only, Show in Files, Copy Label Text, Edit Details and
   Revert to Catalogue (see User corrections). Write Now is off when no image
   of the disc is known. A download shows a progress bar
   with a Cancel button.
-- **Virus card**: shown when the dump the writer would use carries a virus.
+- Virus card: shown when the dump the writer would use carries a virus.
   It names the virus ("Virus Found: SCA" or "Dump Flagged with Saddam"),
   explains it and says who identified it. Remove Before Writing (on by
   default) is offered for a removable boot block virus, and Clean the Stored
@@ -538,7 +538,7 @@ loading the disc again. From the top:
   the file Clean the Stored Image cleans and the warning icon in the
   results all follow the same dump (`Finder._dump_to_write`, handed to the
   pane as `DiskDetail.write_local`).
-- **Details**: platform, crew, disc, catalogue name, type, disc kind,
+- Details: platform, crew, disc, catalogue name, type, disc kind,
   release date (to the day when the catalogue knows it), publisher,
   cracker, the title's version and extras, condition, a Boot Block row, and
   where an image can be found. A fact the user corrected has a small Edited
@@ -550,18 +550,18 @@ loading the disc again. From the top:
   loader, or boot code nobody has identified (`fmt.boot_block_text`). For an
   unmatched library file the row appears once its boot block has been read
   on a worker thread.
-- **On This Disc**: every title with its kind, cracker, publisher, version
+- On This Disc: every title with its kind, cracker, publisher, version
   and extras. The title shown is marked; choosing another shows it and
   selects its row when that row is on the current page.
-- **About the Crew**: the crew's history, founding date, members, source
+- About the Crew: the crew's history, founding date, members, source
   and Wikipedia article, when the catalogue has any.
-- **Trivia**: the catalogue's facts and notes for the title and the disc,
+- Trivia: the catalogue's facts and notes for the title and the disc,
   each with its source and licence, then Wikipedia summaries for the title,
   the disc and the crew, fetched in the background and credited under
   CC BY-SA 4.0. Text laid out in columns or drawn with symbols (a menu screen
   typed into a note, ASCII art, a FILE_ID.DIZ; `fmt.laid_out`) keeps its lines
   in a monospace font and scrolls sideways when it is wider than the pane.
-- **Dumps**: every known dump with its format, flags, source and any virus,
+- Dumps: every known dump with its format, flags, source and any virus,
   and where it is (in the library, or online at a provider). With more than
   one dump, radio buttons choose Best Available (the default) or one dump.
 - **Notes and Credits** and **Scroll Text** (the menu's scroller text,
@@ -570,21 +570,21 @@ loading the disc again. From the top:
 
 ### Queue, Library and History
 
-- **Queue**: disks waiting to be written, reorderable, with the drive choice
+- Queue: disks waiting to be written, reorderable, with the drive choice
   and a Start button. While writing, the page shows the disk in progress,
   track progress, retries and a Cancel button. Before each disk an alert
   asks for the floppy to be inserted (Write, Skip, Stop). At the end a summary
   lists every disk with its result, verification, source and notes, and
   offers to retry the failures or copy a report. A disk queued with its boot
   block virus left in place says so.
-- **Library**: the folders scanned, the download folder, the progress of a
+- Library: the folders scanned, the download folder, the progress of a
   scan or of a boot block check (see Viruses), and counts (images, matched, not matched, duplicates, with a virus, last
   scan), a Viruses Found list and a list of unmatched files. Viruses Found
   shows up to 50 files whose boot block held a virus when it was last checked
   (`Library.infected_files`), each with the virus, where the file is and
   whether the virus can be removed; Clean removes a removable one after
   asking, and keeps the original (see Viruses below).
-- **History**: past write sessions with their summaries.
+- History: past write sessions with their summaries.
 
 An `Adw.Banner` appears when no Greaseweazle is connected. The window follows
 the device every two seconds with `client.device_present`, which reads
