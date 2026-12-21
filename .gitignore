@@ -11,6 +11,7 @@ dist/
 venv/
 *~
 
+# Local notes stay out of the repository.
 TODO.md
 
 # Disk images belong to their owners, never to this repository. Tests build
